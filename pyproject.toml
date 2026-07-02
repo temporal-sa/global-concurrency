@@ -1,0 +1,22 @@
+[project]
+name = "global-concurrency"
+version = "0.1.0"
+description = "A per-queue distributed semaphore for Temporal: cap the global in-flight count of an activity across many workflow executions."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "temporalio>=1.7",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.24",
+]
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
+testpaths = ["tests"]
+# Put the project root on sys.path so tests can import the `workflows` and
+# `activities` packages without an installed package or a src layout.
+pythonpath = ["."]

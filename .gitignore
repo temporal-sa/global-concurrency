@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# uv / virtual environments
+.venv/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
